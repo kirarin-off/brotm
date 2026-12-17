@@ -63,10 +63,18 @@
     },
     "1157": {
       "title": "Легендарный бар",
-      "volume": "118",
+      "volume": "114",
       "last_updated": "1797546038",
       "groups": {
         "": "/proxy/api/imgchest/chapter/qe4goa8gkyj"
+      }
+    },
+    "1158": {
+      "title": "Рокс против Харальда",
+      "volume": "114",
+      "last_updated": "1797546075",
+      "groups": {
+        "": "/proxy/api/imgchest/chapter/dl7pxl63j4o"
       }
     },
     "1166": {
